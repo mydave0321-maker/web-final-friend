@@ -1,4 +1,4 @@
 
 const KEYS = {
-  BOOKS_KEY: "AIzaSyBBvDaiyh_vSleuaXRXNxsNbGjxhmo-6CQ"
+  BOOKS_KEY: "YOUR_GOOGLE_BOOKS_API_KEY"
 };
